@@ -36,8 +36,8 @@
     "esbuild": true
   },
   "devDependencies": {
-    "@anthropic-ai/sdk": "^1.11.0",
-    "@axe-core/playwright": "^4.14.0",
+    "@anthropic-ai/sdk": "^1.14.0",
+    "@axe-core/playwright": "^4.14.1",
     "@huggingface/transformers": "^4.3.2",
     "@lhci/cli": "^0.16.1",
     "@playwright/test": "^1.65.1",
